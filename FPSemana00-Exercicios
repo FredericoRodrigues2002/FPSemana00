@@ -1,0 +1,37 @@
+"""
+peepeepoopoo = ("Leticia", 4, 20, 347)
+
+nome, nivel, vida, experiencia = peepeepoopoo
+
+print("A heroina", nome, "esta no nivel", nivel, "com", vida, "HP e", experiencia, "XP")
+
+
+spawn_point = (0, 0, 0)
+
+print("Variavel x:", spawn_point[0])
+print("Variavel y:", spawn_point[1])
+print("Variavel z:", spawn_point[2])
+
+
+npc_pedro = ("Espada", "Pao", "Amor")
+print("Eu, o Pedro, vendo:", npc_pedro[0],",", npc_pedro[1],"e", npc_pedro[2])
+
+
+moedas = (7, 6, 2)
+tipo = ("ouro", "prata", "bronze")
+valor_moeda = (5, 3, 1)
+
+print("Quantidade de moedas:", moedas[0], "de", tipo[0], "que valem", valor_moeda[0], "cada")
+print("Quantidade de moedas:", moedas[1], "de", tipo[1], "que valem", valor_moeda[1], "cada")
+print("Quantidade de moedas:", moedas[2], "de", tipo[2], "que valem", valor_moeda[2], "cada")
+print("Valor total:", moedas[0]*valor_moeda[0] + moedas[1]*valor_moeda[1] + moedas[2]*valor_moeda[2])
+
+
+scores = ("Ana", "Ferdinanda", "Ophelio", "Evo", "Adda")
+
+primeiros = list(scores[0:2])
+outros = list(scores[2:5])
+
+print(primeiros, outros)
+
+"""
